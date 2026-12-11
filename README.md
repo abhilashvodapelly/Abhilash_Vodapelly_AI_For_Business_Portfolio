@@ -16,15 +16,15 @@ I used generative AI as a learning and troubleshooting resource during the cours
 ## Projects completed in this course:<br>
 
 - Project 1 Chapter 1: Machine Learning Review<br>
-- Project 2 Chapter 3: Classification<br>
-- Project 3 Chapter 5: Support Vector Machines<br>
-- Project 4 Chapter 6: Decision Trees<br>
+- Project 2 Chapter 3: Classification — [Notebook](https://colab.research.google.com/drive/1Vk6KuyOpptbvSNmbCCk9tMSZ6d4q0iNZ)<br>
+- Project 3 Chapter 5: Support Vector Machines — [Colab PDF export](https://drive.google.com/file/d/1d-qWjFUiqNcmfUeQZkqyllpHzb5gm3e6/view)<br>
+- Project 4 Chapter 6: Decision Trees — [Notebook](https://colab.research.google.com/drive/1K-JNzhRU1Mf1iTvz57UWrXc1Mu1xLeHE)<br>
 - Project 5 Chapter 8: Dimensionality Reduction<br>
 - Project 6 Chapter 10: Artificial Neural Networks<br>
-- Project 7 Chapter 16: Natural Language Processing<br>
+- Project 7 Chapter 16: Natural Language Processing — [Notebook](https://drive.google.com/file/d/1h6rMykVU18h9IvEqzyX13WffisOyuv7t/view)<br>
 
 ## Link to the Project Notebooks:<br>
 
 [Link to Project on Google](https://drive.google.com/drive/folders/1_YdAQ37HTkODc4d3qzoFCI-FtbeOuSuB)<br>
 
-*Portfolio assembly status: recovered project files for Projects 2, 3, 4 and 7 are in the folder. The original files for Projects 1, 5 and 6 still need to be added. Folder sharing must be verified before submission.*<br>
+*Portfolio assembly status: the Google Drive folder has verified anyone-with-the-link viewer access. Project files for Projects 2, 3, 4 and 7 are available. The original files for Projects 1, 5 and 6 still need to be added; Project 3 is currently a PDF export.*<br>
