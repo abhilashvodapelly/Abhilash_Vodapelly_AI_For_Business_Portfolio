@@ -11,7 +11,7 @@ As a network engineer, I can relate these concepts to real-world problems such a
 
 ## AI Statement<br>
 
-I used generative AI as a learning and troubleshooting resource during the course. It helped explain machine learning concepts, suggest Python code and debugging approaches, and improve the clarity of written explanations. I also used AI to help organize this portfolio and draft its reflection. AI-generated suggestions and code require review and testing before being treated as correct, and the original project files are the evidence of the coursework.<br>
+I used generative AI as a learning and troubleshooting resource during the course. It helped explain machine learning concepts, suggest Python code and debugging approaches, and improve the clarity of written explanations. I also used AI to help organize this more efficiently. Suggestions and code require review and testing before being treated as correct, and the original project files are the evidence of the coursework.<br>
 
 ## Projects completed in this course:<br>
 
